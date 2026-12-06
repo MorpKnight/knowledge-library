@@ -19,6 +19,7 @@ These topics are directions for future notes; not all have their own pages yet.
 ## Learning notes
 
 - [[projects/monash-research-learning-map|Monash workspace learning map]]
+- [[medical-ai-research/2026-12-06-cxr-preprocessing-and-evaluation-validity|Auditing CXR preprocessing before comparing models or sites]]
 
 ## Related projects
 

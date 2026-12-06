@@ -18,4 +18,9 @@ This map presents learning captured on 4 November 2026 from selected workspace a
 7. [[medical-ai-research/federated-cxr-evaluation-and-reproducibility|Federated CXR evaluation and reproducibility]] — evidence and reporting.
 8. [[infrastructure-homelab/gcp-gpu-tpu-research-environments|GPU and TPU research environments]] — compute lifecycle and reproducibility.
 
+## December 2026 updates
+
+- [[medical-ai-research/2026-12-06-cxr-preprocessing-and-evaluation-validity|Auditing CXR preprocessing before comparing models or sites]]
+- [[infrastructure-homelab/2026-12-06-verifying-research-archives-before-cleanup|Verifying research archives before cloud cleanup]]
+
 Explore the [[projects/monash-research|Monash Research]] project page for more context.

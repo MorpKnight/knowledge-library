@@ -18,6 +18,7 @@ These topics are directions for future notes; not all have their own pages yet.
 
 ## Learning notes
 
+- [[infrastructure-homelab/2026-12-06-verifying-research-archives-before-cleanup|Verifying research archives before cloud cleanup]]
 - [[infrastructure-homelab/gcp-gpu-tpu-research-environments|GPU and TPU research environments]]
 - [[infrastructure-homelab/2026-11-03-qwen-image-21-comfyui-gcp|Qwen Image in ComfyUI on GCP]]
 
