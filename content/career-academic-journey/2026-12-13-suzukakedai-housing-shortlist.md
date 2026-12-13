@@ -299,6 +299,61 @@ Famille Jaune and Green Hill moved up due to base charges and included internet.
 | 19 | 9 | Flats Kaneko 3F | ¥53,333 before fuel | **¥57,833 with LPG**, plus unconfirmed dues | Sources disagree on LPG versus kerosene. |
 | 20 | 10 | Daini Rinkan Corpo 2F | ¥53,500 | **¥58,000** + unconfirmed recurring fees | LPG and hot water listed. Foreign applicants eligible to apply in the listing. |
 
+## 6. December 13, widening the search and testing tighter budgets
+
+The first reranking with revised utilities kept the same 20 offers. Corpo Sano stayed first on the combined comfort and cost assessment at ¥52,440 per month, while Famille Jaune moved from 11th to third at ¥42,840. Reopening the inventory changed the choice more than adjusting the formula alone. The 12:40 review screened **396 candidate records** from the current search, Hermes, and historical audits. The count includes recurring offers for the same unit. Twelve candidates entered that Top 20 from outside the previous list, and its recorded median monthly estimate fell from **¥52,930 to ¥50,500**. That median describes the inventory reranking before the subsequent photo check.
+
+### Budget-oriented Top 20 with interior photos, 13:00 WIB
+
+The next pass required an interior image in the gallery attached to each offer. Felis Higashi-Rinkan dropped out because its matched offer showed a floor plan and exterior, and Sunny House 203 entered once the gallery showed the main room, kitchen, and bathroom. The gallery also corrected the assessment of Frère 107 to a combined bathroom and toilet. A gallery documents the images the agent supplied. The image date, match to the exact room where the number is hidden, and condition at handover still require confirmation. [Felis offer](https://www.myj.co.jp/bukken/r/s/9197.html) · [Sunny House 203](https://www.athome.co.jp/chintai/1135586323/) · [Frère 107](https://suumo.jp/chintai/jnc_000109953552/)
+
+The order balances cost, commute and liveability. Monthly estimates include known recurring charges and the startup allowances of ¥3,000 for electricity with the refrigerator off, ¥2,000 for water, ¥2,500 for city gas or ¥4,500 for LPG for hot water, and ¥3,500 for internet when payable separately. A trailing **+** flags unconfirmed recurring charges. Transport and move-in fees are separate. Prices and gallery observations are the December 13 snapshot.
+
+| Rank | Candidate and gallery | Estimate per month | Door to campus | Main consideration |
+| ---: | --- | ---: | ---: | --- |
+| 1 | [Famille Jaune 201](https://suumo.jp/chintai/jnc_000110849581/) | ¥42,840 | 27–31 min | Free internet, large windows, and closet storage. The strongest balance for a lower budget. |
+| 2 | [Matobasō, 2F](https://smocca.jp/bukken/detail/z_2_7914019f6f05326974087e39ac6e673e) | ¥39,592 | 26–31 min | Lowest estimate. The gallery shows an older interior, and the route requires a transfer. |
+| 3 | [Dome Chuo-Rinkan, 3F](https://suumo.jp/chintai/jnc_000110831963/) | ¥51,433 | 19–23 min | Nearly 20 m², balcony, and free internet. The kitchen and bathroom are compact. |
+| 4 | [Castle Tsukimino A102](https://www.housecom.jp/room_5157520/) | ¥46,833 | 18–22 min | Short commute and low estimate. The loft adds space, while the kitchen and bathroom are small. |
+| 5 | [Apple Court Minami-Rinkan 101](https://www.housecom.jp/room_5942232/) | ¥47,635 | 25–30 min | Living area, kitchen, and bathroom photographed. City gas and free internet help keep costs down. |
+| 6 | [Green Hill Tsukimino 203](https://web.canary-app.jp/chintai/rooms/46654753-bcda-4575-911d-d93cb8bbe9cd/) | ¥46,050 | 27–29 min | The unit 203 gallery shows the kitchen. Internet is included, and the station is about 15 minutes away on foot. |
+| 7 | [Frère Minami-Rinkan 107](https://suumo.jp/chintai/jnc_000109953552/) | ¥47,440 | 25–31 min | IH cooktop and indoor laundry space. The gallery shows a combined bathroom and toilet. |
+| 8 | [Court Chuo-Rinkan 102](https://web.canary-app.jp/chintai/rooms/afa22ea0-fba2-4b9c-9b91-f51f350f1eec/) | ¥51,833 | 17–23 min | Several views of the main room. Close to the station, with a fixed two-year lease. |
+| 9 | [Estatepia MAKI 201](https://www.housecom.jp/room_5798116/) | ¥50,000+ | 22–24 min | An open room with closet storage. The deposit and key money are each one month's rent. |
+| 10 | [Sunny House 101](https://www.athome.co.jp/chintai/1135586223/) | ¥52,823 | 20–24 min | Main room of 7.3 tatami, separate toilet, and free internet. Move-in costs are relatively high. |
+| 11 | [Tokuyu Heim, 1F](https://suumo.jp/chintai/jnc_000111185129/) | ¥50,000–52,000+ | 25–29 min | Gallery shows all three main interior areas. The 22.68 m² unit is within walking distance of campus. Gas type is unresolved. |
+| 12 | [Corpo Sano 201](https://suumo.jp/chintai/jnc_000107857310/) | ¥52,440+ | 21–23 min | The unit 201 gallery shows light from two sides and a relatively spacious kitchen. |
+| 13 | [Land Forest Minami-Rinkan I 105](https://www.housecom.jp/room_5934846/) | ¥52,700 | 23–29 min | Clear interior photos and indoor laundry space. The estimate includes the listed charge for foreign applicants. |
+| 14 | [Pure Coeur Tsuruma 102](https://suumo.jp/chintai/bc_100530493909/) | ¥52,163 | 25–31 min | Gallery shows the main room, kitchen, and bathroom. Close to Tsuruma Station, with a transfer on the campus route. |
+| 15 | [Ogawa 4-chome, 2F](https://www.athome.co.jp/chintai/6984207165/) | ¥53,420 | 21–25 min | Corner unit with interior photos and campus within walking distance. The offer lists zero deposit and key money. |
+| 16 | [Minami-Machida 3-chome, 3F](https://www.athome.co.jp/chintai/6993086668/) | ¥53,420 | 22–30 min | Photos and floor plan show a bright room, separate kitchen, and balcony. Campus is within walking distance. |
+| 17 | [Chateau KYM 103](https://www.wataya.org/property_details?s_bk_id=769976&s_g_id=813188&s_room_id=3104405) | ¥47,550 | 27–32 min | Air-conditioned tatami room. Low estimate, with outdoor laundry space and a commute that can exceed 30 minutes. |
+| 18 | [Castle Tsukimino B206](https://www.housecom.jp/room_3402269/) | ¥46,500–49,500+ | 19–23 min | The gallery shows the main room, kitchen, and bathroom. The higher estimate uses the [second agency offer](https://www.athome.co.jp/chintai/6992917289/). |
+| 19 | [Famille Naruse 106](https://www.eheya.net/detail/300001623001591000006/) | ¥51,000+ | 24–31 min | Gallery shows the main room and kitchen. Spacious layout, with early-exit terms still to check on the five-year lease. |
+| 20 | [Sunny House 203](https://www.athome.co.jp/chintai/1135586323/) | ¥53,823 | 20–24 min | Gallery for unit 203 shows the main room, kitchen, and bathroom. A reserve for unit 101 at ¥1,000 more per month. |
+
+### The ¥45,000 monthly ceiling, 13:09 WIB
+
+The same cost model, interior-photo requirement, and commute target of about 30 minutes yielded two strong offers and two conditional reserves. That was the extent of the shortlist at this ceiling. Green Hill's MiniMini offer has a hidden room number and a different quote from the Apaman offer for unit 203. Suncrest 205 was evaluated as its own offer.
+
+| Status | Offer | Estimate per month | Room below ceiling | Door to campus | What affects the decision |
+| --- | --- | ---: | ---: | ---: | --- |
+| First choice | [Famille Jaune 201](https://suumo.jp/chintai/jnc_000110849581/) | ¥42,840 | ¥2,160 | 27–31 min | Free internet and interior photos. The ad also asks for a co-guarantor. |
+| Lowest estimate | [Matobasō, 2F](https://smocca.jp/bukken/detail/z_2_7914019f6f05326974087e39ac6e673e) | ¥39,592 | ¥5,408 | 26–31 min | Annual guarantor and insurance charges are averaged in. The older building and transfer are trade-offs. |
+| Conditional reserve | [Green Hill Tsukimino, 2F · MiniMini](https://www.homes.co.jp/chintai/b-1089520031050/) | ¥44,600 | ¥400 | 27–31 min | Interior photos and free internet are listed. Unconfirmed recurring charges can use up the margin. The [Apaman package for 203](https://web.canary-app.jp/chintai/rooms/46654753-bcda-4575-911d-d93cb8bbe9cd/) was ¥46,050. |
+| Conditional reserve | [Suncrest Minami-Rinkan 205](https://suumo.jp/chintai/bc_100492199037/) | About ¥44,987 | About ¥13 | 28–33 min | Interior photos were available. The agency's final support and guarantor charges determine whether it fits. |
+
+### Maison Rinkan at ¥50,000, 15:48 WIB
+
+The Hermes comparison at 15:42 matched 26 listings against the inventory. Seventeen had identical URLs, seven were new URLs in known complexes, and two pointed to Maison Rinkan, a new building in the inventory outside Hermes's target-station set. Both offers were for 1R layouts of 17.82 m². The first-floor listing was matched to the building using location, dimensions, pricing and a named comparison listing. The exact room numbers in both offers still require confirmation. [Named first-floor comparison](https://smocca.jp/bukken/detail/z_2_fc8669b7e108f19e3463c290bf57b1ab) · [Second-floor comparison](https://kurasapo.net/chintai-detail/30000374-10826562-20260212010341)
+
+| Offer | Estimate per month | Room below ceiling | Door to campus | Assessment |
+| --- | ---: | ---: | ---: | --- |
+| [Maison Rinkan, 1F](https://realestate.yahoo.co.jp/rent/detail/_000001045049fd4a8711f7c40642ea4076318e9d60c4/) | ¥46,163 | ¥3,837 | About 30–40 min | Preferred reserve in this building. Southwest-facing corner layout, side window, and IH cooktop. |
+| [Maison Rinkan, 2F](https://realestate.yahoo.co.jp/rent/detail/00000104504903c474a96b12962ceb3bb956d5294218/) | ¥47,163 | ¥2,837 | About 30–40 min | Top-floor alternative for privacy. A comparison ad explicitly used photos from another room of the same type. |
+
+Both estimates include an LPG allowance for hot water, internet, the stated debit charge, and an allowance for the annual guarantor fee. Insurance, transport, and move-in fees are separate. The second-floor comparison's guarantor package for foreign applicants would raise the estimate to **¥47,800 before insurance**. The route via Higashi-Rinkan requires a transfer. The direct Tokyu route via Tsukimino takes approximately 32–39 minutes including the longer walk to the station. The two Maison offers add reserves at ¥50,000, while Famille Jaune and Matobasō retain the stronger savings case. Confirm the exact room, water heater, March 2027 availability and application terms from Indonesia. [Second-floor guarantor terms](https://kurasapo.net/chintai-detail/30000374-10826562-20260212010341) · [Campus access](https://www.isct.ac.jp/en/001/access)
+
 ## What to verify next
 
 - Match each offer to a building, block and room number. Retain multiple agency offers when their terms differ.
