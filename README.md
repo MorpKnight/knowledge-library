@@ -1,6 +1,6 @@
 # Knowledge Library
 
-A personal digital garden for learning in public, built with [Quartz 5](https://quartz.jzhao.xyz/). Notes are plain Markdown, connected by links, search, and a graph, and published as a static website.
+A personal digital garden for learning in public, built with [Quartz 5.5.0](https://quartz.jzhao.xyz/). Notes are plain Markdown, connected by links, search, and a graph, and published as a static website.
 
 [Explore the site](https://garden.giovanc.com/) · [GitHub repository](https://github.com/MorpKnight/knowledge-library) · [Quartz documentation](https://quartz.jzhao.xyz/)
 
@@ -10,7 +10,7 @@ The library brings together notes and project maps across AI and machine learnin
 
 ## Get started
 
-Requirements: Node.js 22 or later, npm 10.9.2 or later, and Git. The setup has been verified with Node.js 24.
+Requirements: Node.js 22.22 or later, npm 10.9.2 or later, and Git. The setup has been verified with Node.js 24.
 
 ```sh
 npm ci
@@ -101,4 +101,4 @@ GitHub Pages uses `garden.giovanc.com` as its custom domain, with DNS managed by
 - Keep the working tree clean and review the [Quartz upgrade guide](https://quartz.jzhao.xyz/getting-started/upgrading) before updating. `quartz sync` can commit, pull, and push; review changes before using it.
 - Upstream workflows remain in `.github/workflows/` and are restricted to the Quartz repository; `pages.yml` deploys this site.
 - The optional Quartz theme is disabled and the unavailable Excalidraw plugin reference was removed during setup. The site uses Quartz's standard appearance.
-- The npm audit performed during initial setup reported two moderate findings involving `minimatch` and `serve-handler`; the proposed automatic fix involved a major-version change. Re-run `npm audit` for the current status.
+- Run `npm audit` to review current dependency advisories. The Quartz 5.5.0 lockfile reported one low-severity `minimatch` finding during the upgrade review.
