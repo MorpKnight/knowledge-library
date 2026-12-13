@@ -1,3 +1,258 @@
 @use "./variables.scss" as *;
 
-// put your custom CSS here!
+:root {
+  --atlas-panel: #eeeadb;
+  --atlas-contour: #526e54;
+  --atlas-display: Georgia, "Times New Roman", serif;
+  --bodyFont: system-ui, sans-serif;
+  --headerFont: system-ui, sans-serif;
+}
+
+:root[saved-theme="dark"] {
+  --atlas-panel: #222c24;
+  --atlas-contour: #b0cb9e;
+}
+
+#quartz-root .center {
+  min-inline-size: 0;
+}
+
+#quartz-root .center > article,
+#quartz-root .center > .page-header,
+#quartz-root .center > .page-footer {
+  max-inline-size: 74ch;
+  margin-inline: auto;
+}
+
+:where(a, button, summary):focus-visible {
+  outline: 2px solid var(--secondary);
+  outline-offset: 4px;
+}
+
+body[data-slug="index"] #quartz-root > #quartz-body {
+  @media (min-width: 801px) {
+    grid-template-columns: minmax(11rem, 15rem) minmax(0, 1fr);
+    grid-template-areas:
+      "grid-sidebar-left grid-header"
+      "grid-sidebar-left grid-center"
+      "grid-sidebar-left grid-footer";
+  }
+
+  & > .sidebar.right {
+    display: none;
+  }
+
+  & > .center > :is(article, .page-header, .page-footer) {
+    max-inline-size: 64rem;
+  }
+
+  & > .center > .page-header {
+    margin-top: clamp(1.5rem, 5vw, 4.5rem);
+  }
+
+  & > .sidebar.left {
+    @media (min-width: 801px) {
+      padding-inline: clamp(1rem, 2vw, 2rem);
+      padding-block-start: clamp(1.5rem, 5vw, 4.5rem);
+    }
+  }
+
+  & article #explore-by-topic {
+    margin-block: 2.25rem 0.8rem;
+  }
+
+  & article ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+    gap: 0.5rem;
+    margin-block: 0 1.2rem;
+    padding: 0;
+    list-style: none;
+
+    & > li {
+      position: relative;
+      padding: 0.9rem 1rem;
+      border: 1px solid var(--lightgray);
+      border-radius: 0.35rem;
+      min-inline-size: 0;
+
+      & > a.internal {
+        display: block;
+        margin-block-end: 0.2rem;
+        background: transparent;
+        padding: 0;
+        color: var(--secondary);
+
+        &::after {
+          position: absolute;
+          inset: 0;
+          content: "";
+        }
+      }
+
+      &:hover,
+      &:focus-within {
+        background: var(--atlas-panel);
+      }
+    }
+  }
+}
+
+.atlas-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+  padding: clamp(1.35rem, 5vw, 4.8rem);
+  border: 1px solid var(--lightgray);
+  border-radius: 0.55rem;
+  background: var(--atlas-panel);
+
+  &::before {
+    position: absolute;
+    z-index: -1;
+    inset: -20% -20% 0 25%;
+    content: "";
+    pointer-events: none;
+    background: repeating-radial-gradient(
+      ellipse at 73% 36%,
+      transparent 0 11px,
+      var(--atlas-contour) 12px 13px,
+      transparent 14px 21px
+    );
+    transform: rotate(-19deg) skew(10deg, -11deg);
+    mask-image: linear-gradient(83deg, transparent 12%, black 85%);
+    opacity: 0.19;
+  }
+
+  & > h1 {
+    margin: 0;
+    font: 500 clamp(2.45rem, 6vw, 5.25rem) / 1.02 var(--atlas-display);
+    letter-spacing: -0.045em;
+    text-wrap: balance;
+  }
+
+  & > p {
+    max-inline-size: 34ch;
+    margin: 0.9rem 0 1.4rem;
+    font-size: clamp(1.05rem, 2vw, 1.26rem);
+  }
+}
+
+.atlas-hero-actions,
+.atlas-trail-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem 1rem;
+}
+
+.atlas-search {
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  min-block-size: 2.75rem;
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--secondary);
+  border-radius: 0.3rem;
+  color: var(--light);
+  background: var(--secondary);
+
+  &:hover {
+    background: var(--tertiary);
+    border-color: var(--tertiary);
+  }
+}
+
+a.atlas-link.internal {
+  background: transparent;
+  padding: 0;
+  text-underline-offset: 0.2em;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+.atlas-discovery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: 1.5rem 2.5rem;
+
+  & h2 {
+    margin-top: 0;
+  }
+
+  & ul {
+    padding: 0;
+    margin: 0 0 0.8rem;
+    list-style: none;
+  }
+
+  & li {
+    padding: 0.6rem 0;
+    border-top: 1px solid var(--lightgray);
+  }
+
+  & :is(time, li > span) {
+    display: block;
+    color: var(--darkgray);
+    font-size: 0.92rem;
+  }
+}
+
+.atlas-trail {
+  padding: clamp(0.9rem, 3vw, 1.5rem);
+  border: 1px solid var(--lightgray);
+  border-radius: 0.4rem;
+  background: var(--atlas-panel);
+}
+
+.atlas-trail-heading {
+  justify-content: space-between;
+
+  & h2 {
+    margin: 0;
+    font-size: 1.2rem;
+  }
+
+  & > span {
+    color: var(--darkgray);
+    font-size: 0.9rem;
+  }
+}
+
+.atlas-trail-links {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+  gap: 0.6rem;
+  margin-top: 0.8rem;
+
+  & > a.internal {
+    display: block;
+    padding: 0.6rem 0.75rem;
+    border: 1px solid var(--lightgray);
+    border-radius: 0.25rem;
+    background: var(--light);
+
+    & > span {
+      display: block;
+      font-size: 0.86rem;
+      color: var(--darkgray);
+    }
+  }
+}
+
+body[data-slug="projects/monash-research-learning-map"] article ol {
+  padding-inline-start: 2rem;
+
+  & > li {
+    border-bottom: 1px solid var(--lightgray);
+    padding: 0.75rem 0.5rem;
+
+    &::marker {
+      color: var(--secondary);
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+    }
+  }
+}

@@ -100,5 +100,5 @@ GitHub Pages uses `garden.giovanc.com` as its custom domain, with DNS managed by
 - `origin` points to this repository; `upstream` points to Quartz. The starting upstream revision was `97a2d05` on `v5`.
 - Keep the working tree clean and review the [Quartz upgrade guide](https://quartz.jzhao.xyz/getting-started/upgrading) before updating. `quartz sync` can commit, pull, and push; review changes before using it.
 - Upstream workflows remain in `.github/workflows/` and are restricted to the Quartz repository; `pages.yml` deploys this site.
-- The optional Quartz theme is disabled and the unavailable Excalidraw plugin reference was removed during setup. The site uses Quartz's standard appearance.
+- The optional Quartz theme is disabled and the unavailable Excalidraw plugin reference was removed during setup. The atlas palette lives in `quartz.config.yaml` and its styles in `quartz/styles/custom.scss`. `garden/Atlas.tsx` adds the home page sections and reads the first numbered list in the Monash learning map to build its navigation.
 - Run `npm audit` to review current dependency advisories. The Quartz 5.5.0 lockfile reported one low-severity `minimatch` finding during the upgrade review.

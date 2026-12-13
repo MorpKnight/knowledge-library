@@ -20,24 +20,24 @@ configuration:
       code: IBM Plex Mono
     colors:
       lightMode:
-        light: "#faf8f8"
-        lightgray: "#e5e5e5"
-        gray: "#b8b8b8"
-        darkgray: "#4e4e4e"
-        dark: "#2b2b2b"
-        secondary: "#284b63"
-        tertiary: "#84a59d"
-        highlight: rgba(143, 159, 169, 0.15)
+        light: "#f5f0e6"
+        lightgray: "#d4cab6"
+        gray: "#7a7668"
+        darkgray: "#4c5045"
+        dark: "#222820"
+        secondary: "#33553d"
+        tertiary: "#526e54"
+        highlight: rgba(113, 142, 94, 0.15)
         textHighlight: "#fff23688"
       darkMode:
-        light: "#161618"
-        lightgray: "#393639"
-        gray: "#646464"
-        darkgray: "#d4d4d4"
-        dark: "#ebebec"
-        secondary: "#7b97aa"
-        tertiary: "#84a59d"
-        highlight: rgba(143, 159, 169, 0.15)
+        light: "#171d1a"
+        lightgray: "#414c40"
+        gray: "#9da69a"
+        darkgray: "#c9cbbd"
+        dark: "#f2edde"
+        secondary: "#b0cb9e"
+        tertiary: "#cadba9"
+        highlight: rgba(113, 142, 94, 0.15)
         textHighlight: "#b3aa0288"
 plugins:
   - source: "@quartz-community/created-modified-date"
@@ -80,6 +80,7 @@ plugins:
     enabled: true
     order: 50
     layout:
+      condition: not-index
       position: right
       priority: 30
   - source: "@quartz-community/crawl-links"
@@ -164,6 +165,7 @@ plugins:
   - source: "@quartz-community/graph"
     enabled: true
     layout:
+      condition: not-index
       position: right
       priority: 10
   - source: "@quartz-community/search"
@@ -177,16 +179,19 @@ plugins:
   - source: "@quartz-community/backlinks"
     enabled: true
     layout:
+      condition: not-index
       position: right
       priority: 50
   - source: "@quartz-community/article-title"
     enabled: true
     layout:
+      condition: not-index
       position: beforeBody
       priority: 10
   - source: "@quartz-community/content-meta"
     enabled: true
     layout:
+      condition: not-index
       position: beforeBody
       priority: 20
   - source: "@quartz-community/tag-list"
@@ -261,6 +266,7 @@ plugins:
       language: yaml
     order: 5
     layout:
+      condition: not-index
       position: beforeBody
       priority: 15
       display: all
