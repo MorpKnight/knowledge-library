@@ -1,16 +1,20 @@
 @use "./variables.scss" as *;
 
 :root {
-  --atlas-panel: #eeeadb;
-  --atlas-contour: #526e54;
+  /* Morning Haze, 08:30 — Ercan's Sky Gradient Palettes */
+  --atlas-panel: #e8eef3;
+  --atlas-hero-sky: linear-gradient(155deg, #f7efe2 3%, #e8eef3 44%, #bfd6ec 72%, #8fb8d8);
+  --atlas-contour: #345982;
   --atlas-display: Georgia, "Times New Roman", serif;
   --bodyFont: system-ui, sans-serif;
   --headerFont: system-ui, sans-serif;
 }
 
 :root[saved-theme="dark"] {
-  --atlas-panel: #222c24;
-  --atlas-contour: #b0cb9e;
+  /* Astronomical Dawn, 04:58 */
+  --atlas-panel: #1b2350;
+  --atlas-hero-sky: linear-gradient(155deg, #0b1026 10%, #1b2350 52%, #3a3f7a 83%, #594778);
+  --atlas-contour: #bccbf0;
 }
 
 #quartz-root .center {
@@ -106,6 +110,7 @@ body[data-slug="index"] #quartz-root > #quartz-body {
   border: 1px solid var(--lightgray);
   border-radius: 0.55rem;
   background: var(--atlas-panel);
+  background-image: var(--atlas-hero-sky);
 
   &::before {
     position: absolute;
