@@ -16,6 +16,10 @@ A space to reflect on learning, communicate experience, and prepare for academic
 
 These topics are directions for future notes; not all have their own pages yet.
 
+## Notes
+
+- [[career-academic-journey/2026-12-13-suzukakedai-housing-shortlist|How the Suzukakedai housing shortlist changed]]
+
 ## Related fields
 
 - [[medical-ai-research/index|Medical AI & Research]]
